@@ -1,0 +1,101 @@
+[
+    {
+        "id": 1756372656,
+        "name": "ABS <p> (Akrilonitril Bütadien Stiren)<\/p> ",
+        "slug": "ABS Polimer",
+        "image": "images\/products\/abs.jpg",
+        "price": "Lütfen İletişime Geçiniz",
+        "shortDesc": "ABS (Akrilonitril Bütadien Stiren), yüksek darbe dayanımı, yüzey kalitesi ve işlenebilirliği ile endüstriyel üretimde yaygın olarak kullanılan bir termoplastiktir.",
+        "features": [
+            "- Mükemmel darbe dayanımı",
+            "- Parlak ve düzgün yüzey görünümü",
+            "- Kolay enjeksiyon kalıplama",
+            "- Elektriksel yalıtkanlık özelliği",
+            "- Geri dönüştürülebilir yapı",
+            "- Otomotiv, beyaz eşya ve elektronik sektörlerinde yaygın kullanım"
+        ]
+    },
+    {
+        "id": 1756384433,
+        "name": "PC <p>(Polikarbonat)<\/p> ",
+        "slug": "PC Polimer",
+        "image": "images\/products\/pc.jpg",
+        "price": "Lütfen İletişime Geçiniz",
+        "shortDesc": "PC (Polikarbonat), yüksek sıcaklık dayanımı, mükemmel optik berraklık ve darbe direnci ile öne çıkan mühendislik plastiklerinden biridir.",
+        "features": [
+            "- Yüksek darbe dayanımı ve sertlik",
+            "- Isıya karşı dayanıklı yapı",
+            "- Işık geçirgenliği yüksek, optik berraklık",
+            "- Alev geciktirici seçenekler",
+            "- UV stabilizasyonu ile dış ortam dayanımı",
+            "- Elektronik, otomotiv, medikal ve aydınlatma sektörlerinde geniş kullanım alanı"
+        ]
+    },
+    {
+        "id": 1756384554,
+        "name": "POM<p>(Poliasetal)",
+        "slug": "POM Polimer",
+        "image": "images\/products\/pom.jpg",
+        "price": "Lütfen İletişime Geçiniz",
+        "shortDesc": "POM (Poliasetal), yüksek mekanik dayanımı, düşük sürtünme katsayısı ve boyutsal kararlılığı ile hassas parça üretiminde tercih edilen mühendislik plastiklerinden biridir.",
+        "features": [
+            "- Yüksek sertlik ve mukavemet",
+            "- Düşük sürtünme ve aşınma direnci",
+            "- Mükemmel boyutsal stabilite",
+            "- Kimyasal maddelere karşı dirençli",
+            "- Kolay işlenebilir ve kalıplanabilir",
+            "- Otomotiv, elektrik-elektronik, saat ve makine parçalarında yaygın kullanım"
+        ]
+    },
+    {
+        "id": 1756384764,
+        "name": "ASA<p>(Akrilonitril Stiren Akrilat)<\/p>",
+        "slug": "ASA Polimer",
+        "image": "images\/products\/asa.webp",
+        "price": "Lütfen İletişime Geçiniz",
+        "shortDesc": "ASA (Akrilonitril Stiren Akrilat), UV ve hava koşullarına karşı üstün dayanımıyla dış mekân uygulamalarında ABS’ye alternatif, yüksek darbe direncine sahip bir mühendislik termoplastiğidir.",
+        "features": [
+            "- UV ve hava dayanımı Uzun süreli dış ortamda renk ve mekanik özellik kararlılığı",
+            "- Darbe direnci Geniş sıcaklık aralığında yüksek darbe dayanımı",
+            "- Yüzey kalitesi Parlak, homojen yüzey; iyi boyanabilirlik ve baskı tutulumu",
+            "- Isı performansı Isıya dayanım ve termal yaşlanmaya karşı stabilite",
+            "- Kimyasal direnç Yağlar, deterjanlar ve atmosferik kimyasallara karşı iyi direnç",
+            "- İşlenebilirlik Enjeksiyon, ekstrüzyon ve termoform için uygun; düşük büzülme",
+            "- Uygulamalar Otomotiv dış trim, dış mekan muhafazalar, tabelalar, çatı ve bahçe ekipmanları"
+        ]
+    },
+    {
+        "id": 1756385108,
+        "name": "PMMA <p>(Polimetil Metakrilat)<\/p> ",
+        "slug": "PMMA Polimer",
+        "image": "images\/products\/pmma.webp",
+        "price": "Lütfen İletişime Geçiniz",
+        "shortDesc": "PMMA (Polimetil Metakrilat), üstün optik berraklık, UV ve hava koşullarına dayanım ile çizilmeye karşı görece direnç sunan, enjeksiyon, ekstrüzyon ve termoform süreçlerine uygun bir termoplastiktir.",
+        "features": [
+            "- Optik berraklık: Yüksek ışık geçirgenliği, cam benzeri görünüm ve parlak yüzey",
+            "- UV ve hava dayanımı: Dış ortamda sararma ve matlaşmaya karşı iyi stabilite",
+            "- Yüzey sertliği: Çizilmeye karşı ABS ve PC’ye kıyasla daha sert yüzey",
+            "- Mekanik performans: İyi rijitlik; darbe dayanımı PC’den düşük olsa da camdan yüksektir",
+            "- İşlenebilirlik: Enjeksiyon, ekstrüzyon ve termoform süreçlerinde boyutsal kararlılık",
+            "- Kimyasal direnç: Birçok deterjan ve atmosferik kimyasala karşı yeterli direnç",
+            "- Uygulamalar: Aydınlatma difüzörleri, otomotiv stop lambaları, tabelalar, vitrin kapakları, medikal ve banyo ekipmanları"
+        ]
+    },
+    {
+        "id": 1756385156,
+        "name": "SAN<p>(Stiren Akrilonitril)<\/p>",
+        "slug": "SAN Hammadde",
+        "image": "images\/products\/san.jpg",
+        "price": "Lütfen İletişime Geçiniz",
+        "shortDesc": "SAN (Stiren Akrilonitril) kopolimeri; yüksek parlaklık, iyi optik şeffaflık, rijitlik ve PS’ye göre daha iyi ısı\/kimyasal dayanım sunan, enjeksiyon ve ekstrüzyona uygun bir termoplastiktir.",
+        "features": [
+            "- Optik özellikler: Yüksek parlaklık ve iyi şeffaflık; homojen yüzey görünümü",
+            "- Mekanik performans: Yüksek rijitlik ve boyutsal kararlılık; ABS’ye göre darbe dayanımı daha düşüktür",
+            "- Isı dayanımı: PS’ye kıyasla daha yüksek ısı dayanımı ve termal stabilite",
+            "- Kimyasal direnç: Yağlar, deterjanlar ve birçok evsel kimyasala karşı iyi direnç; güçlü çözücülere duyarlılık gösterebilir",
+            "- İşlenebilirlik: Enjeksiyon kalıplama ve ekstrüzyon için uygun; düşük büzülme ve iyi kalıp izleri",
+            "- UV\/alev seçenekleri: UV stabilize ve alev geciktirici sınıflarda temin edilebilir",
+            "- Uygulamalar: Mutfak ekipmanları, şeffaf kapaklar, kozmetik ambalajları, su arıtma gövdeleri, aydınlatma difüzörleri, ofis ekipmanları"
+        ]
+    }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "title": "Üretimde Verimlilik Artışı",
+    "slug": "uretimde-verimlilik-artisi",
+    "date": "2025-08-01",
+    "summary": "Yeni ekipman yatırımlarıyla üretim hattındaki %20 verimlilik artışı.",
+    "content": "<p>Detaylı içerik...</p>"
+  },
+  {
+    "id": 2,
+    "title": "Sürdürülebilir Kimyasallar",
+    "slug": "surdurulebilir-kimyasallar",
+    "date": "2025-07-15",
+    "summary": "Çevre dostu hammadde kullanımı üzerine yenilikçi yaklaşımlar.",
+    "content": "<p>Detaylı içerik...</p>"
+  }
+]
